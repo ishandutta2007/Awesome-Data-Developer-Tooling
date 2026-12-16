@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[dbt Cloud (dbt Labs)](https://getdbt.com)**  
-
-  Managed cloud IDE, CI/CD job scheduler, semantic layer, and documentation workspace for developing, testing, and deploying modular SQL and Python data transformations.
-
-
-
-- **[Databricks Developer Tools & Asset Bundles](https://databricks.com)**  
-
-  Unified developer workflow suite featuring Databricks Connect, VS Code/JetBrains extensions, CLI, and declarative Asset Bundles for CI/CD across notebooks, jobs, and Delta Live Tables.
-
-
-
-- **[Tobiko Cloud (Managed SQLMesh)](https://tobikodata.com)**  
-
-  Enterprise transformation and virtual data environment platform enabling column-level lineage, zero-copy CI/CD plan previews, and multi-warehouse SQL optimization.
-
-
-
-- **[GitHub Codespaces](https://github.com)**  
-
-  Cloud-hosted, pre-configured Dev Container environments allowing data teams to spin up standardized Python, Spark, dbt, and DuckDB workspaces in seconds from any browser or VS Code.
-
-
-
-- **[Cursor](https://cursor.com)**  
-
-  AI-first code editor built on VS Code featuring multi-file codebase indexing, inline SQL/Python generation, and terminal agent workflows widely adopted by data engineers.
-
-
-
-- **[Hex](https://hex.tech)**  
-
-  Collaborative polyglot analytics workspace combining chained SQL and Python cells, reactive dependency graphs, AI code assistance, and interactive published data apps.
-
-
-
-- **[Deepnote](https://deepnote.com)**  
-
-  Cloud-native collaborative data science and SQL notebook workspace featuring real-time multiplayer editing, native warehouse connectors, and instant dashboard publishing.
-
-
-
-- **[Docker Desktop & Docker Hub](https://docker.com)**  
-
-  Industry-standard containerization toolkit enabling data developers to run local databases, Kafka brokers, Airflow stacks, and reproducible ETL containers identically across laptops and cloud.
-
-
-
-- **[Postman](https://postman.com)**  
-
-  Collaborative API development and testing platform used by data engineers to inspect REST/GraphQL ingestion endpoints, mock webhooks, and automate API tests.
-
-
-
-- **[GitKraken](https://gitkraken.com)**  
-
-  Cross-platform visual Git client, CLI, and pull-request collaboration suite simplifying branch management, interactive rebasing, and merge conflict resolution for data repositories.
+| Product | Description | Starting Paid Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Databricks Developer Tools & Asset Bundles](https://databricks.com)** | Unified developer workflow suite featuring Databricks Connect, VS Code/JetBrains extensions, CLI, and declarative Asset Bundles for CI/CD across notebooks, jobs, and Delta Live Tables. | **$0.10–$0.15/DBU** (Jobs compute), **$0.22/DBU** (SQL Classic/Pro), **$0.70/DBU** (SQL Serverless) | **Free Edition:** $0 forever, serverless-only, quota-limited environment for learning; **Free Trial:** up to $400 promotional credits (personal email trials capped at 50 DBUs/hr, CPU-only). | **$190B** valuation ($7B+ revenue run-rate) |
+| **[Cursor](https://cursor.com)** | AI-first code editor built on VS Code featuring multi-file codebase indexing, inline SQL/Python generation, and terminal agent workflows widely adopted by data engineers. | **$8/month** (Plus) or **$30/month** (Premium) | **Hobby Plan:** $0 forever with limited basic tab completions and limited Agent/Chat requests; includes a **14-day trial** of advanced features on signup. | **$60B** acquisition valuation ($4B+ ARR) |
+| **[GitHub Codespaces](https://github.com)** | Cloud-hosted, pre-configured Dev Container environments allowing data teams to spin up standardized Python, Spark, dbt, and DuckDB workspaces in seconds from any browser or VS Code. | **$0.18/hour** (2-core), **$0.36/hour** (4-core), **$0.07/GB-month** storage | **GitHub Free:** 120 core hours/month (60 clock hours on 2-core) and 15 GB-months storage; **GitHub Pro:** 180 core hours/month and 20 GB-months storage. | **$7.5B** acquisition valuation (Microsoft Cloud: $214B+ rev) |
+| **[Postman](https://postman.com)** | Collaborative API development and testing platform used by data engineers to inspect REST/GraphQL ingestion endpoints, mock webhooks, and automate API tests. | **$9/user/month** (Solo, billed annually) or **$19/user/month** (Team, billed annually) | **Free Plan:** 1 user only, up to 5 integrations, 100 AI credits, and ~10,000 monthly Postman API/cloud resource calls. | **$5.6B** peak valuation ($270M–$310M+ ARR) |
+| **[dbt Cloud (dbt Labs)](https://getdbt.com)** | Managed cloud IDE, CI/CD job scheduler, semantic layer, and documentation workspace for developing, testing, and deploying modular SQL and Python data transformations. | **$100/seat/month** (Starter plan, up to 5 developer seats) | **Developer Plan:** $0 forever for 1 developer seat, 1 project, and up to **3,000 successful models built per month**. | **$4.2B** valuation ($100M+ ARR; merged with Fivetran) |
+| **[Docker Desktop & Docker Hub](https://docker.com)** | Industry-standard containerization toolkit enabling data developers to run local databases, Kafka brokers, Airflow stacks, and reproducible ETL containers identically across laptops and cloud. | **$9/user/month** (Pro, billed annually) or **$11/user/month** (monthly) | **Personal Plan:** $0 forever for individuals, educators, and small businesses (<250 employees and <$10M annual revenue); 1 private repo, 200 image pulls per 6 hours. | **$2.1B** valuation ($100M–$500M+ est. revenue) |
+| **[Hex](https://hex.tech)** | Collaborative polyglot analytics workspace combining chained SQL and Python cells, reactive dependency graphs, AI code assistance, and interactive published data apps. | **~$36/editor/month** (Professional) or **~$75/editor/month** (Team) | **Community Plan:** $0 forever, ~4GB RAM / 0.5 CPU compute profile, up to 5 projects/apps, 7-day version history, and restricted monthly AI credits. | **$1.2B** valuation ($20M–$42M+ ARR) |
+| **[Deepnote](https://deepnote.com)** | Cloud-native collaborative data science and SQL notebook workspace featuring real-time multiplayer editing, native warehouse connectors, and instant dashboard publishing. | **$39/editor/month** (Team, billed annually) or **$49/editor/month** (monthly) | **Free Plan:** $0 forever, up to 5 active projects, up to 3 editors, unlimited Basic machine hours (5 GB RAM, 2 vCPU), 7-day revision history, and limited AI calls. | **~$96M** est. valuation (~$3.9M–$4.3M est. ARR) |
+| **[Tobiko Cloud (Managed SQLMesh)](https://tobikodata.com)** | Enterprise transformation and virtual data environment platform enabling column-level lineage, zero-copy CI/CD plan previews, and multi-warehouse SQL optimization. | **Platform fee + pay-as-you-go consumption** (custom quote via sales) | **No public free tier** for Tobiko Cloud; **SQLMesh OSS** is free forever (Apache 2.0) for self-hosted CLI workflows. | **$21.8M** raised (acquired by Fivetran) |
+| **[GitKraken](https://gitkraken.com)** | Cross-platform visual Git client, CLI, and pull-request collaboration suite simplifying branch management, interactive rebasing, and merge conflict resolution for data repositories. | **$5/seat/month** (Pro, billed annually) | **Free Plan:** $0 forever for local and public/open-source repos only (no private repos); includes a **14-day Pro trial** on signup. | **~$10M–$15M** est. annual revenue |
 
 
 
