@@ -55,7 +55,7 @@ The global data developer tooling and analytics engineering market is estimated 
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending).*
+*Sorted by GitHub Stars_Count (descending).*
 
 - **[uv (`astral-sh/uv`)](https://github.com/astral-sh/uv)** [![GitHub Repo stars](https://img.shields.io/github/stars/astral-sh/uv?style=social&color=white)](https://github.com/astral-sh/uv/stargazers)  
   ⚡ Ultra-fast Rust-powered Python package and project manager, replacing `pip`, `pip-tools`, and `virtualenv` in modern data engineering workflows.
